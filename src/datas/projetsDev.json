@@ -42,6 +42,14 @@
       "pSite": "https://services-numeriques.unimes.fr/"
     },
     {
+      "pImg": "img/Dev/snap.webp",
+      "pName": "Site du Service Numérique d'Accompagnement Pédagogique",
+      "pDescription": "Création du site SNAP",
+      "pInfos": " ",
+
+      "pSite": "https://snap.unimes.fr/"
+    },
+    {
       "pImg": "img/Dev/etu.webp",
       "pName": "Guide étudiant",
       "pDescription": "Refonte visuelle du guide étudiant",
